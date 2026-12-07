@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore the menu, opening hours and contact details for The Coffee Corner, a fictional neighbourhood coffee shop.">
+  <title>The Coffee Corner</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="#top">The Coffee Corner</a>
+      <nav aria-label="Main navigation">
+        <a href="#menu">Menu</a>
+        <a href="#hours">Hours</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container" aria-labelledby="welcome">
+      <div class="hero-copy">
+        <h1 id="welcome">The Coffee<br>Corner</h1>
+        <p>Welcome to your neighbourhood coffee shop. Drop in for a smooth flat white, a buttery croissant and a quiet moment to yourself.</p>
+        <a class="button" href="#menu">Explore the menu <span aria-hidden="true">↓</span></a>
+      </div>
+      <img class="hero-image" src="coffee.webp" alt="Flat white and a butter croissant on a wooden café table">
+    </section>
+
+    <section class="menu-section" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <h2 id="menu-title">The menu</h2>
+        <div class="menu-grid">
+          <section class="menu-card" aria-labelledby="coffee-title">
+            <h3 id="coffee-title">Coffee & tea</h3>
+            <dl class="price-list">
+              <div><dt>Espresso</dt><dd>£2.30</dd></div>
+              <div><dt>Flat white</dt><dd>£3.30</dd></div>
+              <div><dt>Cappuccino</dt><dd>£3.40</dd></div>
+              <div><dt>English breakfast tea</dt><dd>£2.50</dd></div>
+            </dl>
+          </section>
+          <section class="menu-card" aria-labelledby="bakes-title">
+            <h3 id="bakes-title">From the bakery</h3>
+            <dl class="price-list">
+              <div><dt>Butter croissant</dt><dd>£2.80</dd></div>
+              <div><dt>Pain au chocolat</dt><dd>£3.10</dd></div>
+              <div><dt>Cinnamon bun</dt><dd>£3.50</dd></div>
+              <div><dt>Banana bread</dt><dd>£3.20</dd></div>
+            </dl>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <div class="container visit-grid">
+      <section id="hours" aria-labelledby="hours-title">
+        <h2 id="hours-title">Opening hours</h2>
+        <dl class="price-list">
+          <div><dt>Monday–Friday</dt><dd>8 am–5 pm</dd></div>
+          <div><dt>Saturday</dt><dd>9 am–5 pm</dd></div>
+          <div><dt>Sunday</dt><dd>9 am–3 pm</dd></div>
+        </dl>
+      </section>
+      <section id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <address>
+          12 Willow Lane, Little Brook<br>
+          <a href="mailto:hello@coffeecorner.example">hello@coffeecorner.example</a>
+        </address>
+        <p class="contact-note">Sample contact details for a fictional coffee shop.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">The Coffee Corner</div>
+  </footer>
+</body>
+</html>
